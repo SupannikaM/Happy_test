@@ -1,0 +1,6 @@
+{
+  "name": "แบบประเมินความสุขของคนไทย (TMHI-15)",
+  "description": "ระบบประเมินดัชนีชี้วัดความสุขคนไทยฉบับสั้น 15 ข้อ พร้อมบันทึกข้อมูลสมาชิก ประวัติการประเมิน และแดชบอร์ดสถิติผ่าน Google Sheets",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
